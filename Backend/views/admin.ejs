@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VIGASI | Admin Database</title>
+    <link rel="stylesheet" href="/admin.css">
+</head>
+<body>
+    <div class="admin-full-container">
+        <header class="admin-header">
+            <div class="brand">VIGASI<span>.database</span></div>
+            <div class="controls">
+                <button onclick="showFolder('contacts')" id="btn-contacts" class="tab-btn active">Contacts</button>
+                <button onclick="showFolder('careers')" id="btn-careers" class="tab-btn">Careers</button>
+                <a href="http://localhost:5173" class="exit-link">Exit to Site</a>
+            </div>
+        </header>
+
+        <section id="contacts-list" class="card-grid">
+            <% contacts.forEach(c => { %>
+                <div class="data-card">
+                    <span class="id-tag">CONTACT_ENTRY</span>
+                    <h3><%= c.name %></h3>
+                    <p class="email"><%= c.email %></p>
+                    <div class="msg-box"><%= c.message %></div>
+                </div>
+            <% }) %>
+        </section>
+
+        <section id="careers-list" class="card-grid" style="display: none;">
+            <% careers.forEach(app => { %>
+                <div class="data-card">
+                    <span class="id-tag">CAREER_APP</span>
+                    <h3><%= app.fullName %></h3>
+                    <p class="email"><%= app.email %></p>
+                    <div class="msg-box">Position: <%= app.position %></div>
+                </div>
+            <% }) %>
+        </section>
+    </div>
+
+    <script>
+        function showFolder(f) {
+            document.getElementById('contacts-list').style.display = f === 'contacts' ? 'grid' : 'none';
+            document.getElementById('careers-list').style.display = f === 'careers' ? 'grid' : 'none';
+            document.getElementById('btn-contacts').classList.toggle('active', f === 'contacts');
+            document.getElementById('btn-careers').classList.toggle('active', f === 'careers');
+        }
+    </script>
+</body>
+</html>

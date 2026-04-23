@@ -1,0 +1,113 @@
+/* DARK THEME ROOT */
+.admin-cyber-container {
+    display: flex;
+    min-height: 100vh;
+    background: #020617; /* Matches Image 2 background */
+    color: #ffffff;
+    font-family: 'Inter', sans-serif;
+}
+
+/* SIDEBAR STYLES */
+.cyber-sidebar {
+    width: 260px;
+    background: rgba(5, 11, 26, 0.95);
+    border-right: 1px solid #1e293b;
+    padding: 40px 20px;
+}
+
+.admin-logo { font-size: 24px; font-weight: 800; margin-bottom: 50px; letter-spacing: 2px; }
+.admin-logo span { color: #3b82f6; }
+
+.nav-group { display: flex; flex-direction: column; gap: 12px; }
+
+.nav-btn {
+    padding: 15px;
+    background: transparent;
+    border: none;
+    color: #94a3b8;
+    text-align: left;
+    cursor: pointer;
+    border-radius: 10px;
+    transition: 0.3s;
+    font-weight: 600;
+}
+
+.nav-btn:hover { color: #ffffff; background: rgba(59, 130, 246, 0.05); }
+
+.nav-btn.active {
+    background: rgba(59, 130, 246, 0.1);
+    color: #3b82f6;
+    border-left: 4px solid #3b82f6;
+}
+
+/* MAIN VIEWPORT */
+.admin-viewport { flex: 1; padding: 60px 40px; overflow-y: auto; }
+
+.viewport-header { margin-bottom: 50px; }
+.viewport-header h1 { font-size: 42px; font-weight: 800; }
+.viewport-header h1 span { color: #3b82f6; }
+.viewport-header p { color: #94a3b8; margin-top: 10px; }
+
+/* GRID & GLASS CARDS */
+.admin-cards-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+    gap: 30px;
+}
+
+.cyber-glass-card {
+    background: rgba(30, 41, 59, 0.4); /* Glass effect */
+    border: 1px solid #1e293b;
+    padding: 30px;
+    border-radius: 20px;
+    backdrop-filter: blur(10px);
+    transition: 0.3s ease;
+}
+
+.cyber-glass-card:hover {
+    transform: translateY(-8px);
+    border-color: #3b82f6;
+    box-shadow: 0 0 25px rgba(59, 130, 246, 0.15);
+}
+
+.card-tag { font-size: 11px; color: #3b82f6; font-weight: bold; letter-spacing: 1px; }
+.cyber-glass-card h3 { margin: 15px 0 5px; font-size: 22px; }
+.card-email { color: #94a3b8; font-size: 14px; margin-bottom: 20px; }
+
+.card-data-box {
+    background: #020617;
+    padding: 15px;
+    border-radius: 10px;
+    font-size: 13px;
+    color: #cbd5e1;
+    min-height: 70px;
+    border: 1px solid #0f172a;
+}
+
+.card-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 25px;
+}
+
+.timestamp { font-size: 11px; color: #475569; }
+
+.view-btn {
+    padding: 8px 16px;
+    background: transparent;
+    border: 1px solid #2563eb;
+    color: #3b82f6;
+    border-radius: 8px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.view-btn:hover { background: #2563eb; color: white; }
+
+/* MOBILE RESPONSIVE */
+@media (max-width: 768px) {
+    .admin-cyber-container { flex-direction: column; }
+    .cyber-sidebar { width: 100%; border-right: none; border-bottom: 1px solid #1e293b; }
+    .viewport-header h1 { font-size: 32px; }
+}

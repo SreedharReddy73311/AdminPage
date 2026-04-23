@@ -1,0 +1,66 @@
+body {
+    background: #020617;
+    color: white;
+    margin: 0;
+    font-family: 'Inter', sans-serif;
+}
+
+.admin-full-container {
+    padding: 40px;
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+.admin-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #1e293b;
+    padding-bottom: 20px;
+    margin-bottom: 40px;
+}
+
+.brand { font-size: 24px; font-weight: 800; }
+.brand span { color: #3b82f6; }
+
+.controls { display: flex; gap: 15px; align-items: center; }
+
+.tab-btn {
+    background: #0f172a;
+    border: 1px solid #1e293b;
+    color: #94a3b8;
+    padding: 10px 20px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.tab-btn.active {
+    background: #2563eb;
+    color: white;
+    border-color: #2563eb;
+}
+
+.exit-link {
+    color: #64748b;
+    text-decoration: none;
+    font-size: 14px;
+    margin-left: 20px;
+}
+
+.card-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+    gap: 25px;
+}
+
+.data-card {
+    background: rgba(30, 41, 59, 0.4);
+    border: 1px solid #1e293b;
+    padding: 25px;
+    border-radius: 12px;
+}
+
+.id-tag { color: #3b82f6; font-size: 10px; font-weight: bold; display: block; margin-bottom: 10px; }
+.email { color: #94a3b8; margin: 10px 0; }
+.msg-box { background: #020617; padding: 15px; border-radius: 8px; font-size: 14px; color: #cbd5e1; }

@@ -1,0 +1,53 @@
+.jobs-dark-bg {
+  background: radial-gradient(circle at center, #0a192f 0%, #020617 100%);
+  min-height: 100vh;
+  padding: 60px 20px;
+  color: white;
+}
+
+.jobs-container { max-width: 1100px; margin: auto; }
+
+.jobs-header { text-align: center; margin-bottom: 50px; }
+.jobs-header h1 { font-size: 42px; font-weight: 800; }
+.jobs-header h1 span { color: #3b82f6; }
+.jobs-header p { color: #94a3b8; margin-top: 10px; }
+
+.jobs-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: 25px;
+}
+
+.job-glass-card {
+  background: rgba(30, 41, 59, 0.4);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  padding: 30px;
+  border-radius: 20px;
+  backdrop-filter: blur(10px);
+  transition: 0.3s ease-in-out;
+}
+
+.job-glass-card:hover {
+  transform: translateY(-8px);
+  border-color: #3b82f6;
+  box-shadow: 0 10px 30px rgba(59, 130, 246, 0.2);
+}
+
+.job-id { font-size: 12px; color: #3b82f6; font-weight: bold; }
+.job-glass-card h3 { margin: 15px 0; font-size: 22px; }
+.job-meta { display: flex; gap: 15px; font-size: 14px; color: #94a3b8; margin-bottom: 15px; }
+.salary-tag { color: #10b981; font-weight: 600; margin-bottom: 20px; }
+
+.apply-now-btn {
+  width: 100%;
+  padding: 12px;
+  background: transparent;
+  border: 1px solid #3b82f6;
+  color: #3b82f6;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.apply-now-btn:hover { background: #3b82f6; color: white; }
